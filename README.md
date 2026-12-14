@@ -5,9 +5,10 @@ This software is a tool for developers of [SAPIENT](https://www.gov.uk/guidance/
 components to use to test compliance of their component to the SAPIENT standard - [BSI Flex 335](https://knowledge.bsigroup.com/products/bsi-flex-335-v2-0-2023-sapient-network-of-autonomous-sensors-and-effectors-interface-control-document-specification-specification?version=standard).
 
 ## Dependencies
-This software requires [PostgreSQL](https://www.postgresql.org/) (version 12) to be installed prior 
-to installation of the test harness software. Later versions of PostgreSQL do not work with the
-test harness software.
+This software requires [PostgreSQL](https://www.postgresql.org/) to be installed prior to
+installation of the test harness software. The software has been tested with version 15 of
+PostgreSQL. Users wishing to use more recent versions of PostgreSQL will need to conduct their
+own testing to confirm the software works as expected with later versions of PostgreSQL.
 
 ## System requirements
 The SAPIENT Test Harness software runs on the Microsoft Windows operating system. Two system 
@@ -19,6 +20,7 @@ guarantee can be made as to whether they will work or not.
 | Microsoft Windows | Windows 10 Business Edition (x64), 22h2 | Windows 11 Home (x64), 23H2 |
 | Microsoft .NET 6 SDK | 6.0.408 | 6.0.421 |
 | PostgreSQL (x64) | 12.14.2 | 12.18.1 |
+|  | | 15.20 |
 | Microsoft Visual Studio | Visual Studio Professional 2022 (x64), LTSC 17.6.2 | Visual Studio Community 2022 (x64), 17.9.6 |
 
 Note: Microsoft Visual Studio is only required if you intend to compile the software from the 
